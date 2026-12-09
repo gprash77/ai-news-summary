@@ -1,14 +1,4 @@
 {
-  "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology": "2026-11-24T23:47:08.392843",
-  "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive": "2026-11-24T23:47:08.392843",
-  "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": "2026-11-24T23:47:08.392843",
-  "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state": "2026-11-24T23:47:08.392843",
-  "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization": "2026-11-24T23:47:08.392843",
-  "https://z.ai/blog/glm-5.4?utm_source=tldrai": "2026-11-24T23:47:08.392843",
-  "https://code.claude.com/docs/en/claude-ship?utm_source=tldrai": "2026-11-24T23:47:08.392843",
-  "https://www.natural.com/blog/voice?utm_source=tldrai": "2026-11-24T23:47:08.392843",
-  "https://www.nijho.lt/post/orchestrating-orchestrators/?utm_source=tldrai": "2026-11-24T23:47:08.392843",
-  "https://arxiv.org/abs/2611.29513?utm_source=tldrai": "2026-11-24T23:47:08.392843",
   "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent": "2026-11-25T23:29:40.464900",
   "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers": "2026-11-25T23:29:40.464900",
   "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems": "2026-11-25T23:29:40.464900",
@@ -121,5 +111,16 @@
   "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier?utm_source=tldrai": "2026-12-08T04:01:00.443922",
   "https://github.com/google-deepmind/formal-papers?utm_source=tldrai": "2026-12-08T04:01:00.443922",
   "https://microsoft.github.io/FreeHand/?utm_source=tldrai": "2026-12-08T04:01:00.443922",
-  "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026?utm_source=tldrai": "2026-12-08T04:01:00.443922"
+  "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026?utm_source=tldrai": "2026-12-08T04:01:00.443922",
+  "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": "2026-12-09T01:10:30.649845",
+  "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj": "2026-12-09T01:10:30.649845",
+  "https://openai.com/index/vulnerability-response-with-ai": "2026-12-09T01:10:30.649845",
+  "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world": "2026-12-09T01:10:30.649845",
+  "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/?utm_source=tldrai": "2026-12-09T01:10:30.649845",
+  "https://cursor.com/changelog/multiplayer-slack?utm_source=tldrai": "2026-12-09T01:10:30.649845",
+  "https://benjamintodd.org/p/verifiable-tasks?utm_source=tldrai": "2026-12-09T01:10:30.649845",
+  "https://siddhantkhare.com/writing/nine-strange-things-qwen4-did?utm_source=tldrai": "2026-12-09T01:10:30.649845",
+  "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/?utm_source=tldrai": "2026-12-09T01:10:30.649845",
+  "https://github.com/facebookresearch/Mini-Frontier-Lab?utm_source=tldrai": "2026-12-09T01:10:30.649845",
+  "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu?utm_source=tldrai": "2026-12-09T01:10:30.649845"
 }
